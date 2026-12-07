@@ -1,0 +1,20 @@
+{
+  "name": "dd",
+  "package": "dd",
+  "version": "1.0.0",
+  "title": "مكتبة dd — مكتبة dd للغة APL للغة APL",
+  "description": "مكتبة dd للغة APL. كلمات عربية للغة APL تلف حزمة dd.",
+  "entry": "dd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dd"
+}
