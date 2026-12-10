@@ -3,7 +3,7 @@
  "package": "dd",
  "version": "1.0.0",
  "title": "مكتبة dd للغة APL",
- "description": "مكتبة dd للغة APL. كلمات عربية للغة APL تلف حزمة dd.",
+ "description": "مخططات قرار ثنائية بأسماء عربية: إضافة المتغيرات والتعبيرات المنطقية.",
  "entry": "dd_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
